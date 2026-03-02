@@ -1,0 +1,8 @@
+In your modules/networking/main.tf (conceptually):
+
+Create one resource "aws_vpc" block
+Decide on a CIDR (common safe choices: 10.0.0.0/16 or 172.16.0.0/12 — avoid 172.31.0.0/16 to not mimic default)
+Add public + private subnets (at least 2 each, across AZs)
+Internet Gateway for public
+Route tables
+NAT Gateway (or NAT instance) if you want private subnet internet access

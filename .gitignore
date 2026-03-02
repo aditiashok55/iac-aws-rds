@@ -1,0 +1,7 @@
+# Terraform core files
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate.backup
+*.tfstate.*.backup
+.terraform.*
