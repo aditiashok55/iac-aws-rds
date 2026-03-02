@@ -9,7 +9,7 @@ resource "aws_vpc" "main" {
 
 resource "aws_subnet" "public-subnet-main-a" {
   vpc_id     = aws_vpc.main.id
-  cidr_block = "10.0.1.0/24"
+  cidr_block = "your_CIDR/24" # Replace with your actual CIDR address
   availability_zone= "${var.region}a"
 
   map_public_ip_on_launch = true
@@ -21,7 +21,7 @@ resource "aws_subnet" "public-subnet-main-a" {
 
 resource "aws_subnet" "private-subnet-main-a" {
   vpc_id     = aws_vpc.main.id
-  cidr_block = "10.0.101.0/24"
+  cidr_block = "your_CIDR/24" # Replace with your actual CIDR address
   availability_zone= "${var.region}a"
 
   map_public_ip_on_launch = false
@@ -33,7 +33,7 @@ resource "aws_subnet" "private-subnet-main-a" {
 
 resource "aws_subnet" "proxy-subnet-main-a" {
   vpc_id     = aws_vpc.main.id
-  cidr_block = "10.0.0.0/25"
+  cidr_block = "your_CIDR/25" # Replace with your actual CIDR address
   availability_zone= "${var.region}a"
 
   map_public_ip_on_launch = false
@@ -45,7 +45,7 @@ resource "aws_subnet" "proxy-subnet-main-a" {
 
 resource "aws_subnet" "db-subnet-main-a" {
   vpc_id     = aws_vpc.main.id
-  cidr_block = "10.0.0.128/25"
+  cidr_block = "your_CIDR/25" # Replace with your actual CIDR address
   availability_zone= "${var.region}b"
 
   map_public_ip_on_launch = false
